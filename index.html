@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal portfolio of Your Name, a web developer.">
+  <title>Your Name — Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Your Name home"><span class="brand-mark">Y</span><span>YourName<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Let’s talk <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
+        <h1>Hi, I’m <span class="accent">Your Name.</span><br>I build things for the web<span class="accent">.</span></h1>
+        <p class="hero-lede">I’m an aspiring web developer who enjoys turning ideas into thoughtful, useful digital experiences.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a><a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-meta"><span>BASED IN YOUR CITY</span><span class="meta-line"></span><span>LEARNING • BUILDING • GROWING</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative abstract illustration">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-card"><span class="code-symbol">&lt;/&gt;</span><span class="art-caption">CREATIVE<br>DEVELOPER</span><span class="art-star">✳</span></div>
+        <span class="floating-tag tag-top">HTML · CSS</span><span class="floating-tag tag-bottom">IDEAS → IMPACT</span>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-icon">↓</span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="wrap two-col">
+        <div><p class="eyebrow">01 / A LITTLE ABOUT ME</p><h2>Curious mind.<br><span class="muted">Creative builder.</span></h2></div>
+        <div class="about-copy"><p class="large-copy">I believe good websites should feel simple, work smoothly, and make people’s lives a little easier.</p><p>I’m currently developing my skills in front-end web development. I enjoy learning how design and code come together, experimenting with new ideas, and improving with every project.</p><a class="text-link" href="#contact">More about me <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="skills">
+      <div class="section-heading"><div><p class="eyebrow">02 / MY TOOLKIT</p><h2>Skills &amp; <span class="muted">tools.</span></h2></div><p class="section-note">A growing toolkit for creating clean, responsive web experiences.</p></div>
+      <ul class="skill-grid">
+        <li><span class="skill-number">01</span><span class="skill-icon">⌘</span><h3>HTML5</h3><p>Semantic structure and accessible content.</p></li>
+        <li><span class="skill-number">02</span><span class="skill-icon">✳</span><h3>CSS3</h3><p>Responsive layouts, styling and animation.</p></li>
+        <li><span class="skill-number">03</span><span class="skill-icon">JS</span><h3>JavaScript</h3><p>Interactive features and dynamic experiences.</p></li>
+        <li><span class="skill-number">04</span><span class="skill-icon">▦</span><h3>Flexbox &amp; Grid</h3><p>Flexible layouts that adapt to every screen.</p></li>
+        <li><span class="skill-number">05</span><span class="skill-icon">⌁</span><h3>Git &amp; GitHub</h3><p>Version control and sharing my work.</p></li>
+      </ul>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="eyebrow">03 / SELECTED WORK</p><h2>Things I’ve <span class="muted">made.</span></h2></div><p class="section-note">A couple of projects I’m building and learning from.</p></div>
+        <div class="project-grid">
+          <article class="project-card"><div class="project-visual visual-one"><span class="visual-label">PROJECT / 001</span><div class="mini-window"><div class="window-dots"><i></i><i></i><i></i></div><div class="mini-title">Your next<br><b>great idea.</b></div><div class="mini-bar"></div><div class="mini-blocks"><i></i><i></i><i></i></div></div><span class="visual-index">01</span></div><div class="project-info"><div><p class="project-type">WEB DESIGN · HTML · CSS</p><h3>Personal Portfolio</h3><p>A responsive home for my work, skills and story.</p></div><a class="round-link" href="#contact" aria-label="Ask me about the Personal Portfolio project">↗</a></div></article>
+          <article class="project-card"><div class="project-visual visual-two"><span class="visual-label">PROJECT / 002</span><div class="weather-card"><span>YOUR DAILY DASHBOARD</span><strong>24°</strong><span>Make today count.</span><div class="weather-sun">☼</div></div><span class="visual-index">02</span></div><div class="project-info"><div><p class="project-type">UI CONCEPT · RESPONSIVE DESIGN</p><h3>Daily Dashboard</h3><p>A simple dashboard concept for everyday information.</p></div><a class="round-link" href="#contact" aria-label="Ask me about the Daily Dashboard project">↗</a></div></article>
+        </div>
+        <p class="project-disclaimer">Replace these sample project descriptions with your own completed work before publishing.</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="wrap contact-inner"><p class="eyebrow">04 / HAVE A PROJECT IN MIND?</p><h2>Let’s make<br>something <span>great.</span></h2><p>I’m always happy to connect, learn and talk about ideas.</p><a class="button button-light" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a><div class="contact-spark">✳</div></div></section>
+  </main>
+
+  <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-mark">Y</span><span>YourName<span class="brand-dot">.</span></span></a><p>Designed &amp; built with curiosity.</p><div class="social-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div><span class="copyright">© <span id="year"></span> YOUR NAME</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
